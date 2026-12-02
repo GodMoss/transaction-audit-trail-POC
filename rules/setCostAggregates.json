@@ -1,6 +1,6 @@
 {
   "created": "2026-11-25T18:41:11.390704Z",
-  "modified": "2026-11-25T18:41:11.390704Z",
+  "modified": "2026-12-01T14:33:47.463901Z",
   "id": 19731,
   "name": "Set Cost Aggregates",
   "variableName": "setCostAggregates",
@@ -75,7 +75,7 @@
       "showMessage": false,
       "unionWithCurrentValue": false,
       "clearValue": false,
-      "scriptContent": "let totalCost = txn.line.functions.sumField(txn.line.custom.cost, 0);\nreturn totalCost;"
+      "scriptContent": "let totalCost = txn.line.functions.sumField(txn.line.custom.cost, 0);\nreturn totalCost;\n//test"
     }
   ],
   "lastModifiedBy": "provisioning-es-test@logik.io",
