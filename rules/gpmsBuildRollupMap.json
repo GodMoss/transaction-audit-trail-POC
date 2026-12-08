@@ -1,11 +1,11 @@
 {
   "created": "2026-12-07T16:28:50.053610Z",
-  "modified": "2026-12-07T23:54:13.963469Z",
+  "modified": "2026-12-08T00:07:17.924946Z",
   "id": 20576,
   "name": "GPMS Build Rollup Map",
   "variableName": "gpmsBuildRollupMap",
   "description": "",
-  "status": "active",
+  "status": "inactive",
   "condition": {
     "groupingType": "always",
     "customLogic": null,
@@ -16,7 +16,7 @@
     {
       "type": "Determination",
       "created": "2026-12-07T16:32:15.633047Z",
-      "modified": "2026-12-07T16:32:15.633047Z",
+      "modified": "2026-12-08T00:07:17.925029Z",
       "id": 56156,
       "fieldVariableName": "txn.custom.gpmsRollupMap",
       "scriptId": 14277,
