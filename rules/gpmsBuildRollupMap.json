@@ -1,0 +1,40 @@
+{
+  "created": "2026-12-07T16:28:50.053610Z",
+  "modified": "2026-12-07T23:54:13.963469Z",
+  "id": 20576,
+  "name": "GPMS Build Rollup Map",
+  "variableName": "gpmsBuildRollupMap",
+  "description": "",
+  "status": "active",
+  "condition": {
+    "groupingType": "always",
+    "customLogic": null,
+    "scriptId": null,
+    "conditions": []
+  },
+  "actions": [
+    {
+      "type": "Determination",
+      "created": "2026-12-07T16:32:15.633047Z",
+      "modified": "2026-12-07T16:32:15.633047Z",
+      "id": 56156,
+      "fieldVariableName": "txn.custom.gpmsRollupMap",
+      "scriptId": 14277,
+      "variableName": "gpmsBuildRollupMap_action_1",
+      "values": [],
+      "setReadOnly": true,
+      "overrideUserInput": true,
+      "showMessage": false,
+      "unionWithCurrentValue": false,
+      "clearValue": false,
+      "scriptContent": "var parents = txn.line.functions.lookupField(txn.line.custom.gpmsParentLineRef);\nvar lineCount = txn.line.functions.countField(txn.line.quantity);\nvar qtyTotal = txn.line.functions.sumField(txn.line.quantity);\nvar refs = txn.line.functions.lookupField(txn.line.custom.gpmsLineRef);\nreturn 'lookupLen=' + parents.length + '|count=' + lineCount + '|sum=' + qtyTotal + '|refLen=' + refs.length;"
+    }
+  ],
+  "lastModifiedBy": "provisioning-es-test@logik.io",
+  "scope": "TXN_HEADER",
+  "entityIdentifier": "TXN_HEADER#gpmsBuildRollupMap",
+  "ruleGroups": [
+    "aggregatesAndRollups"
+  ],
+  "category": "CUSTOM"
+}
